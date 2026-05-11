@@ -1,0 +1,39 @@
+<Window x:Class="TaskManager.Views.TaskFormWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nova Tarefa"
+        Height="450"
+        Width="400"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <StackPanel>
+
+            <TextBlock Text="Título"/>
+            <TextBox x:Name="TitleBox"
+                     Margin="0 5 0 15"/>
+
+            <TextBlock Text="Descrição"/>
+            <TextBox x:Name="DescriptionBox"
+                     Height="80"
+                     TextWrapping="Wrap"
+                     AcceptsReturn="True"
+                     Margin="0 5 0 15"/>
+
+            <TextBlock Text="Categoria"/>
+            <TextBox x:Name="CategoryBox"
+                     Margin="0 5 0 15"/>
+
+            <TextBlock Text="Data Limite"/>
+            <DatePicker x:Name="DueDatePicker"
+                        Margin="0 5 0 15"/>
+
+            <Button Content="Salvar"
+                    Height="40"
+                    Click="Save_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
